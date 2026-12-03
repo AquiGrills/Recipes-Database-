@@ -1,0 +1,535 @@
+[
+  {
+    "id": 11,
+    "category": "HM Craft Swirls",
+    "name": "HM Martini Craft - Cucumber Mint",
+    "yields": "15.5 fl oz / 1 Serving",
+    "allergens": "",
+    "equipment": "Metal Shaker, 5 oz flight glass, 14 oz martini glass",
+    "ingredients": [
+      {
+        "amount": "10",
+        "unit": "leaves",
+        "item": "Mint - Fresh"
+      },
+      {
+        "amount": "2",
+        "unit": "fl oz",
+        "item": "Vodka - Ketel One Botanical Cucumber & Mint"
+      },
+      {
+        "amount": "0.5",
+        "unit": "fl oz",
+        "item": "Cointreau"
+      },
+      {
+        "amount": "1",
+        "unit": "bar spoon",
+        "item": "Simple Syrup"
+      },
+      {
+        "amount": "1",
+        "unit": "fl oz",
+        "item": "Liquor - Midori"
+      },
+      {
+        "amount": "0.5",
+        "unit": "each",
+        "item": "Lime - Fresh"
+      },
+      {
+        "amount": "11.25",
+        "unit": "fl oz",
+        "item": "Mix - House Margarita"
+      }
+    ],
+    "instructions": [
+      "Add all ingredients to Metal Shaker with 1 small scoop of ice (do not add House Margarita)",
+      "Shake well",
+      "Strain 2 oz into 5 oz flight glass",
+      "Strain remainder into 14 oz martini glass",
+      "Fill remainder of 14 oz glass with House Margarita",
+      "Garnish with mint leaf"
+    ],
+    "notes": "",
+    "onMenu": true
+  },
+  {
+    "id": 17,
+    "category": "HM Craft Swirls",
+    "name": "HM Martini Craft - Prickly Pear Lemon Drop",
+    "yields": "15.5 fl oz / 1 Serving",
+    "allergens": "",
+    "equipment": "Metal Shaker, 5 oz flight glass, 14 oz martini glass",
+    "ingredients": [
+      {
+        "amount": "2",
+        "unit": "fl oz",
+        "item": "Vodka - Deep Eddy Lemon"
+      },
+      {
+        "amount": "0.5",
+        "unit": "fl oz",
+        "item": "Cointreau"
+      },
+      {
+        "amount": "0.25",
+        "unit": "fl oz",
+        "item": "Puree - Prickly Pear"
+      },
+      {
+        "amount": "0.5",
+        "unit": "fl oz",
+        "item": "Agua Fresca - Aqui Lemonade"
+      },
+      {
+        "amount": "11.25",
+        "unit": "fl oz",
+        "item": "Mix - House Margarita"
+      }
+    ],
+    "instructions": [
+      "Add all ingredients to Metal Shaker with 1 small scoop of ice (do not add House Margarita)",
+      "Shake well",
+      "Strain 2 oz into 5 oz flight glass",
+      "Strain remainder into 14 oz martini glass",
+      "Fill remainder of 14 oz glass with House Margarita",
+      "Garnish with lemon twist"
+    ],
+    "notes": "",
+    "onMenu": true
+  },
+  {
+    "id": 13,
+    "category": "HM Craft Swirls",
+    "name": "HM Martini Craft - Gran Centenario Blackberry",
+    "yields": "15.5 fl oz / 1 Serving",
+    "allergens": "",
+    "equipment": "Metal Shaker, 5 oz flight glass, 14 oz martini glass",
+    "ingredients": [
+      {
+        "amount": "2",
+        "unit": "fl oz",
+        "item": "Tequila - Gran Centenario Reposado"
+      },
+      {
+        "amount": "0.75",
+        "unit": "fl oz",
+        "item": "Cointreau"
+      },
+      {
+        "amount": "0.25",
+        "unit": "fl oz",
+        "item": "Puree - Hibiscus"
+      },
+      {
+        "amount": "0.5",
+        "unit": "fl oz",
+        "item": "Puree - Blackberry"
+      },
+      {
+        "amount": "1.5",
+        "unit": "fl oz",
+        "item": "Agua Fresca - Aqui Lemonade"
+      },
+      {
+        "amount": "0.25",
+        "unit": "fl oz",
+        "item": "Simple Syrup"
+      },
+      {
+        "amount": "9.25",
+        "unit": "fl oz",
+        "item": "Mix - House Margarita"
+      }
+    ],
+    "instructions": [
+      "Add all ingredients to Metal Shaker with 1 small scoop of ice (do not add House Margarita)",
+      "Shake once",
+      "Strain 2 oz into 5 oz flight glass",
+      "Strain remainder into 14 oz martini glass",
+      "Fill remainder of 14 oz glass with House Margarita"
+    ],
+    "notes": "",
+    "onMenu": true
+  },
+  {
+    "id": 16,
+    "category": "HM Craft Swirls",
+    "name": "HM Martini Craft - Manhattan",
+    "yields": "15.5 fl oz / 1 Serving",
+    "allergens": "",
+    "equipment": "Metal Shaker, 5 oz flight glass, 14 oz martini glass",
+    "ingredients": [
+      {
+        "amount": "2",
+        "unit": "fl oz",
+        "item": "Whiskey - Maker's Mark 46"
+      },
+      {
+        "amount": "0.5",
+        "unit": "fl oz",
+        "item": "Noilly Pratt Sweet Vermouth"
+      },
+      {
+        "amount": "0.5",
+        "unit": "fl oz",
+        "item": "Cointreau"
+      },
+      {
+        "amount": "1",
+        "unit": "each",
+        "item": "Maraschino Cherry"
+      },
+      {
+        "amount": "11.5",
+        "unit": "fl oz",
+        "item": "Mix - House Margarita"
+      }
+    ],
+    "instructions": [
+      "Add all ingredients to Metal Shaker with 1 small scoop of ice (do not add House Margarita or Maraschino Cherry)",
+      "Shake once",
+      "Strain 2 oz into 5 oz flight glass",
+      "Strain remainder into 14 oz martini glass",
+      "Fill remainder of 14 oz glass with House Margarita",
+      "Garnish with Maraschino Cherry"
+    ],
+    "notes": "",
+    "onMenu": true
+  },
+  {
+    "id": 9,
+    "category": "HM Craft Swirls",
+    "name": "HM Martini Craft - 21 Seeds Valencia",
+    "yields": "15.5 fl oz / 1 Serving",
+    "allergens": "",
+    "equipment": "Metal Shaker, 5 oz flight glass, 14 oz martini glass",
+    "ingredients": [
+      {
+        "amount": "2",
+        "unit": "fl oz",
+        "item": "Tequila - 21 Seeds Valencia Orange"
+      },
+      {
+        "amount": "0.5",
+        "unit": "fl oz",
+        "item": "Cointreau"
+      },
+      {
+        "amount": "0.25",
+        "unit": "fl oz",
+        "item": "Puree - Mandarin / Tangerine"
+      },
+      {
+        "amount": "0.25",
+        "unit": "fl oz",
+        "item": "Mix - Orgeat Blend"
+      },
+      {
+        "amount": "0.75",
+        "unit": "fl oz",
+        "item": "Mix - Limeade"
+      },
+      {
+        "amount": "10.75",
+        "unit": "fl oz",
+        "item": "Mix - House Margarita"
+      }
+    ],
+    "instructions": [
+      "Add all ingredients to Metal Shaker with 1 small scoop of ice (do not add House Margarita)",
+      "Shake once",
+      "Strain 2 oz into 5 oz flight glass",
+      "Strain remainder into 14 oz martini glass",
+      "Fill remainder of 14 oz glass with House Margarita",
+      "Garnish with orange peel"
+    ],
+    "notes": "",
+    "onMenu": true
+  },
+  {
+    "id": 10,
+    "category": "HM Craft Swirls",
+    "name": "HM Martini Craft - Cosmo",
+    "yields": "15.5 fl oz / 1 Serving",
+    "allergens": "",
+    "equipment": "Metal Shaker, 5 oz flight glass, 14 oz martini glass",
+    "ingredients": [
+      {
+        "amount": "2",
+        "unit": "fl oz",
+        "item": "Vodka - Belvedere Organic"
+      },
+      {
+        "amount": "1",
+        "unit": "fl oz",
+        "item": "Cointreau"
+      },
+      {
+        "amount": "2",
+        "unit": "fl oz",
+        "item": "Juice - Cranberry"
+      },
+      {
+        "amount": "9.5",
+        "unit": "fl oz",
+        "item": "Mix - House Margarita"
+      }
+    ],
+    "instructions": [
+      "Add all ingredients to Metal Shaker with 1 small scoop of ice (do not add House Margarita)",
+      "Shake well",
+      "Strain 2 oz into 5 oz flight glass",
+      "Strain remainder into 14 oz martini glass",
+      "Fill remainder of 14 oz glass with House Margarita",
+      "Garnish with lemon twist"
+    ],
+    "notes": "",
+    "onMenu": true
+  },
+  {
+    "id": 2,
+    "category": "Specialty Drinks",
+    "name": "16oz - Carlitos Cadillac Rocks",
+    "yields": "7.25 fl oz",
+    "allergens": "",
+    "equipment": "Metal Shaker, 16 oz glass",
+    "ingredients": [
+      {
+        "amount": "2",
+        "unit": "fl oz",
+        "item": "Tequila - Sauza Hornitos Reposado"
+      },
+      {
+        "amount": "0.5",
+        "unit": "fl oz",
+        "item": "Cointreau"
+      },
+      {
+        "amount": "0.5",
+        "unit": "fl oz",
+        "item": "Liquor - Grand Marnier"
+      },
+      {
+        "amount": "1.5",
+        "unit": "halves",
+        "item": "Lime - Fresh"
+      },
+      {
+        "amount": "1",
+        "unit": "bar spoon",
+        "item": "Simple Syrup"
+      }
+    ],
+    "instructions": [
+      "Add all ingredients to Metal Shaker with ice (do not add Grand Marnier)",
+      "Shake well and pour into 16 oz glass over ice",
+      "Float Grand Marnier on top"
+    ],
+    "notes": "",
+    "onMenu": true
+  },
+  {
+    "id": 33,
+    "category": "Specialty Drinks",
+    "name": "16oz - Strawberry Lemonade Rocks",
+    "yields": "11 fl oz",
+    "allergens": "",
+    "equipment": "16 oz glass, Metal Shaker",
+    "ingredients": [
+      {
+        "amount": "2",
+        "unit": "fl oz",
+        "item": "Vodka - Tito's"
+      },
+      {
+        "amount": "1",
+        "unit": "fl oz",
+        "item": "Puree - Strawberry"
+      },
+      {
+        "amount": "2",
+        "unit": "halves",
+        "item": "Lemon - fresh"
+      },
+      {
+        "amount": "2.5",
+        "unit": "fl oz",
+        "item": "Agua Fresca - Aqui Lemonade"
+      },
+      {
+        "amount": "1",
+        "unit": "bar spoon",
+        "item": "Simple syrup"
+      }
+    ],
+    "instructions": [
+      "Add all ingredients to Metal Shaker with ice",
+      "Shake well",
+      "Pour into 16 oz cup over ice",
+      "Garnish with a Lemon Slice"
+    ],
+    "notes": "",
+    "onMenu": true
+  },
+  {
+    "id": 29,
+    "category": "Specialty Drinks",
+    "name": "16oz - Aqui Hurricane Rocks",
+    "yields": "9.25 fl oz / 1 Serving",
+    "allergens": "",
+    "equipment": "16 oz glass, Metal Shaker",
+    "ingredients": [
+      {
+        "amount": "2.5",
+        "unit": "fl oz",
+        "item": "Rum - Mount Gay Eclipse Gold"
+      },
+      {
+        "amount": "2",
+        "unit": "halves",
+        "item": "Lime - Fresh"
+      },
+      {
+        "amount": "2.5",
+        "unit": "fl oz",
+        "item": "Mix - Aqui POG Puree"
+      },
+      {
+        "amount": "2.5",
+        "unit": "fl oz",
+        "item": "Juice - Pineapple"
+      }
+    ],
+    "instructions": [
+      "Fill 16 oz glass to top with ice",
+      "Add all ingredients to glass",
+      "Shake using Metal Shaker, then pour back into glass"
+    ],
+    "notes": "",
+    "onMenu": true
+  },
+  {
+    "id": 6,
+    "category": "Specialty Drinks",
+    "name": "16oz - Gran Centenario Paloma Rocks",
+    "yields": "8.75 fl oz",
+    "allergens": "",
+    "equipment": "Metal Shaker, 16 oz glass",
+    "ingredients": [
+      {
+        "amount": "2",
+        "unit": "fl oz",
+        "item": "Tequila - Gran Centenario Plata"
+      },
+      {
+        "amount": "1",
+        "unit": "fl oz",
+        "item": "Tequila - Dulce Vida Grapefruit"
+      },
+      {
+        "amount": "1",
+        "unit": "each",
+        "item": "Lime - Fresh"
+      },
+      {
+        "amount": "1",
+        "unit": "bar spoon",
+        "item": "Simple Syrup"
+      },
+      {
+        "amount": "3",
+        "unit": "fl oz",
+        "item": "Fever Tree Sparkling Pink Grapefruit"
+      }
+    ],
+    "instructions": [
+      "Add all ingredients to Metal Shaker with 2 scoops of ice (do not add Fever Tree Grapefruit Soda)",
+      "Shake well",
+      "Pour Fever Tree Grapefruit Soda into 16 oz glass first, then strain shaker contents in",
+      "Garnish with Lime Wedge"
+    ],
+    "notes": "",
+    "onMenu": true
+  },
+  {
+    "id": 1,
+    "category": "Specialty Drinks",
+    "name": "16oz - Classico Rocks",
+    "yields": "6.72 fl oz",
+    "allergens": "",
+    "equipment": "Metal Shaker, 16 oz glass",
+    "ingredients": [
+      {
+        "amount": "2",
+        "unit": "fl oz",
+        "item": "Tequila - Cazadores Rep"
+      },
+      {
+        "amount": "0.5",
+        "unit": "fl oz",
+        "item": "Cointreau"
+      },
+      {
+        "amount": "2",
+        "unit": "halves",
+        "item": "Lime - Fresh"
+      },
+      {
+        "amount": "1",
+        "unit": "bar spoon",
+        "item": "Simple syrup"
+      },
+      {
+        "amount": "2",
+        "unit": "dashes",
+        "item": "Orange Bitters"
+      }
+    ],
+    "instructions": [
+      "Add all ingredients to Metal Shaker with 1 scoop of ice",
+      "Shake well and pour into 16 oz glass over ice",
+      "Garnish with a Lime Wedge"
+    ],
+    "notes": "",
+    "onMenu": true
+  },
+  {
+    "id": 5,
+    "category": "Specialty Drinks",
+    "name": "16oz - Skinny Margarita Rocks",
+    "yields": "10.5 fl oz",
+    "allergens": "",
+    "equipment": "Metal Shaker, 16 oz glass",
+    "ingredients": [
+      {
+        "amount": "2",
+        "unit": "fl oz",
+        "item": "Tequila - Cabo Wabo Rep"
+      },
+      {
+        "amount": "0.5",
+        "unit": "fl oz",
+        "item": "Cointreau"
+      },
+      {
+        "amount": "2",
+        "unit": "halves",
+        "item": "Lime - Fresh"
+      },
+      {
+        "amount": "1",
+        "unit": "half",
+        "item": "Orange - Fresh"
+      }
+    ],
+    "instructions": [
+      "Add all ingredients to Metal Shaker with 1.5 scoops of ice (do not add Soda Water)",
+      "Shake well and pour into 16 oz cup over ice",
+      "Top with Soda Water"
+    ],
+    "notes": "",
+    "onMenu": true
+  }
+]
